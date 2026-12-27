@@ -1,0 +1,27 @@
+name: Android APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ana]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Kaynak kodu al
+        uses: actions/checkout@v4
+
+      - name: Godot Android ile derle
+        uses: barichello/godot-ci:4.3
+        with:
+          godot-version: 4.3
+        env:
+          GODOT_VERSION: 4.3
+        run: godot --headless --path . --export-debug "Android" build/KaranlikKrallik.apk
+
+      - name: APK dosyasını sakla
+        uses: actions/upload-artifact@v4
+        with:
+          name: Karanlik-Krallik-APK
+          path: build/KaranlikKrallik.apk
