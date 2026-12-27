@@ -1,4 +1,3 @@
-
 name: Android APK
 
 on:
@@ -10,14 +9,14 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    container:
+      image: barichello/godot-ci:4.3
+
     steps:
       - name: Kaynak kodu al
         uses: actions/checkout@v4
 
-      - name: Godot Android ile derle
-        uses: barichello/godot-ci:4.3
-        with:
-          godot-version: 4.3
+      - name: Android APK derle
         run: |
           mkdir -p build
           godot --headless --path . --export-debug "Android" build/KaranlikKrallik.apk
