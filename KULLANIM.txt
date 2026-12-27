@@ -1,0 +1,21 @@
+KARANLIK KRALLIK - Godot 4.8 proje paketi
+
+Açılış:
+1. ZIP'i çıkar.
+2. Godot 4.8'de project.godot dosyasını içe aktar/aç.
+3. F6 değil, F6 yerine F5 / Çalıştır (Main Scene) ile oyunu başlat.
+
+Bu pakette:
+- Üçüncü şahıs kamera ve oyuncu
+- Mobil ekranda yön, zıplama, saldırı, iksir ve çanta düğmeleri
+- Prosedürel orman başlangıç haritası
+- Takip edip saldıran yaratıklar
+- Can, mana ve deneyim göstergeleri
+- Seviye atlama, altın ve eşya çantası
+- 5 yaratıklık ilk görev ve ödül
+- Yaratıklar azaldığında yeniden doğma
+
+Önemli:
+Bu, orijinal projenin üzerine hazırlanmış oynanabilir tek oyunculu prototiptir; ticari ölçekte tamamlanmış Metin2 değildir.
+Gerçek karakter/yaratık animasyonları, özgün 3D modeller, çok oyunculu sunucu, kayıt/yükleme, görev zincirleri, sesler ve denge testleri sonraki geliştirme işleridir.
+Android APK üretmek için Godot Android export templates, Android SDK/JDK ve export preset kurulumu gerekir. Bu ortamda APK derlemesi/doğrulaması yapılmamıştır.
