@@ -1,9 +1,11 @@
+
 name: Android APK
 
 on:
   workflow_dispatch:
   push:
-    branches: [ana]
+    branches:
+      - ana
 
 jobs:
   build:
@@ -16,9 +18,9 @@ jobs:
         uses: barichello/godot-ci:4.3
         with:
           godot-version: 4.3
-        env:
-          GODOT_VERSION: 4.3
-        run: godot --headless --path . --export-debug "Android" build/KaranlikKrallik.apk
+        run: |
+          mkdir -p build
+          godot --headless --path . --export-debug "Android" build/KaranlikKrallik.apk
 
       - name: APK dosyasını sakla
         uses: actions/upload-artifact@v4
